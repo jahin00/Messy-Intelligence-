@@ -1,0 +1,30 @@
+name: CI
+on: [push, pull_request]
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python-version: ["3.11", "3.12"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - name: Install engine deps
+        run: pip install "pandas>=2.0" "openpyxl>=3.1"
+      - name: Engine + phase tests (canonical)
+        working-directory: messy-intelligence
+        run: |
+          python test_engine.py
+          python test_phase1.py
+          python test_phase2.py
+          python test_phase3.py
+          python sync_engine.py --check
+      - name: Same suite in NiceGUI copy
+        working-directory: messy-intelligence-nicegui
+        run: |
+          python test_engine.py
+          python test_phase1.py
+          python test_phase2.py
+          python test_phase3.py
