@@ -1,0 +1,70 @@
+{
+  "dataset": "messy_clean.csv",
+  "rows": 30,
+  "cols": 18,
+  "dataset_version": null,
+  "run_id": null,
+  "score": 93.42,
+  "gate": "PASS WITH WARNINGS — 169 non-critical issue(s) remain",
+  "gate_state": "PASS WITH WARNINGS",
+  "issues_total": 169,
+  "issues_by_severity": {
+    "Critical": 0,
+    "High": 74,
+    "Medium": 95,
+    "Low": 0
+  },
+  "rules": {
+    "rules_total": 16,
+    "rules_evaluated": 15,
+    "rules_passed": 9,
+    "rules_failed": 6,
+    "rules_disabled": 0,
+    "rules_not_evaluated": 1,
+    "rules_error": 0,
+    "pass_rate_pct": 60.0
+  },
+  "failed_rules": [
+    {
+      "rule_id": "DQ-001",
+      "rule": "Required values present",
+      "failed_count": 159
+    },
+    {
+      "rule_id": "DQ-006",
+      "rule": "Values inside the normal range (IQR)",
+      "failed_count": 6
+    },
+    {
+      "rule_id": "DQ-007",
+      "rule": "No future-dated records",
+      "failed_count": 1
+    },
+    {
+      "rule_id": "DQ-010",
+      "rule": "Cross-field arithmetic holds (total = price x qty)",
+      "failed_count": 2
+    },
+    {
+      "rule_id": "DQ-012",
+      "rule": "No unexplained timeline silence",
+      "failed_count": 1
+    },
+    {
+      "rule_id": "DQ-014",
+      "rule": "Identifier values are unique",
+      "failed_count": 4
+    }
+  ],
+  "freshness": {
+    "evaluated": true,
+    "column": "order_date",
+    "newest": "2027-12-25",
+    "age_days": -376,
+    "max_age_days": 30,
+    "stale": false,
+    "note": "Newest order_date is 2027-12-25 (376 day(s) after the as-of date 2026-12-14) — fresh by this rule; DQ-007 covers future dates."
+  },
+  "contract_violations": [],
+  "schema_diff": null
+}

@@ -1,0 +1,16 @@
+field,definition,type,required,filled,records,coverage_pct,provenance_classes,admission
+date,"Record date, day-first unless declared otherwise",date,False,29,30,96.7,normalized=29,extracted/normalized/declared enter KPIs; inferred excluded; unknown = absent
+person_name,Person named in the record,text,True,30,30,100.0,declared=4; extracted=26,extracted/normalized/declared enter KPIs; inferred excluded; unknown = absent
+phone,"Phone number, normalised digits",text,True,28,30,93.3,normalized=28,extracted/normalized/declared enter KPIs; inferred excluded; unknown = absent
+email,Email address,text,False,3,30,10.0,extracted=3,extracted/normalized/declared enter KPIs; inferred excluded; unknown = absent
+order_id,Order / invoice identifier,text,False,19,30,63.3,normalized=19,extracted/normalized/declared enter KPIs; inferred excluded; unknown = absent
+product,Product or item name as written,text,False,30,30,100.0,declared=4; extracted=23; normalized=3,extracted/normalized/declared enter KPIs; inferred excluded; unknown = absent
+category,Product category as written or mapped,text,False,8,30,26.7,declared=2; extracted=6,extracted/normalized/declared enter KPIs; inferred excluded; unknown = absent
+quantity,Quantity of items,number,False,29,30,96.7,declared=5; normalized=24,extracted/normalized/declared enter KPIs; inferred excluded; unknown = absent
+unit_price,Price per unit,money,False,6,30,20.0,normalized=6,extracted/normalized/declared enter KPIs; inferred excluded; unknown = absent
+amount,Record total amount,money,True,28,30,93.3,normalized=28,extracted/normalized/declared enter KPIs; inferred excluded; unknown = absent
+percent,Percentage value as written,percent,False,0,30,0.0,,extracted/normalized/declared enter KPIs; inferred excluded; unknown = absent
+city,City / location as written,text,False,19,30,63.3,extracted=19,extracted/normalized/declared enter KPIs; inferred excluded; unknown = absent
+payment_method,Payment method as written,text,False,1,30,3.3,extracted=1,extracted/normalized/declared enter KPIs; inferred excluded; unknown = absent
+paid_status,Paid / unpaid status as written,text,False,11,30,36.7,extracted=10; normalized=1,extracted/normalized/declared enter KPIs; inferred excluded; unknown = absent
+url,URL as written,text,False,0,30,0.0,,extracted/normalized/declared enter KPIs; inferred excluded; unknown = absent

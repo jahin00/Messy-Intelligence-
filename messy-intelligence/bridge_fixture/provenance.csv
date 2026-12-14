@@ -1,0 +1,451 @@
+entry_no,field,value,provenance_class,rule_id,span_start,span_end,provenance,confidence,confidence_tier
+1,date,2026-03-12,normalized,date.pattern,13,23,12/03/2026,0.97,high
+1,person_name,Rahim Uddin,extracted,person_name.pattern,0,11,Rahim Uddin,0.85,medium
+1,phone,01712345678,normalized,phone.pattern,79,91,01712-345678,0.98,high
+1,email,,unknown,,,,,,
+1,order_id,A-1023,normalized,order_id.pattern,59,72,order #A-1023,0.95,high
+1,product,Wireless Mouse,extracted,product.pattern,44,58,Wireless Mouse,0.85,medium
+1,category,Electronics,extracted,category.pattern,100,111,Electronics,0.7,low
+1,quantity,3.0,normalized,quantity.pattern,41,44,3x ,0.94,high
+1,unit_price,,unknown,,,,,,
+1,amount,4500.0,normalized,amount.pattern,24,36,"paid 4,500tk",0.95,high
+1,percent,,unknown,,,,,,
+1,city,Dhaka,extracted,city.pattern,93,98,Dhaka,0.85,medium
+1,payment_method,,unknown,,,,,,
+1,paid_status,paid,extracted,paid_status.pattern,24,28,paid,0.85,medium
+1,url,,unknown,,,,,,
+2,date,2026-03-14,normalized,date.pattern,0,10,2026-03-14,0.97,high
+2,person_name,Fatema Akter,extracted,person_name.pattern,13,25,Fatema Akter,0.62,low
+2,phone,01819223344,normalized,phone.pattern,71,83,01819-223344,0.98,high
+2,email,fatema@example.com,extracted,email.pattern,86,104,fatema@example.com,0.98,high
+2,order_id,,unknown,,,,,,
+2,product,Bluetooth Speaker,extracted,product.pattern,38,55,Bluetooth Speaker,0.85,medium
+2,category,,unknown,,,,,,
+2,quantity,2.0,normalized,quantity.pattern,35,38,2x ,0.94,high
+2,unit_price,,unknown,,,,,,
+2,amount,3600.0,normalized,amount.pattern,58,68,"3,600 taka",0.92,high
+2,percent,,unknown,,,,,,
+2,city,Chattogram,extracted,city.pattern,107,117,Chattogram,0.85,medium
+2,payment_method,,unknown,,,,,,
+2,paid_status,,unknown,,,,,,
+2,url,,unknown,,,,,,
+3,date,2026-03-15,normalized,date.pattern,29,39,15-03-2026,0.97,high
+3,person_name,Karim Islam,declared,person_name.labelled,10,21,Karim Islam,0.98,high
+3,phone,+8801711998877,normalized,phone.pattern,110,125,+8801711-998877,0.98,high
+3,email,,unknown,,,,,,
+3,order_id,,unknown,,,,,,
+3,product,Laptop Stand,declared,product.labelled,47,59,Laptop Stand,0.95,high
+3,category,,unknown,,,,,,
+3,quantity,2.0,declared,quantity.labelled,61,67,qty: 2,0.98,high
+3,unit_price,1250.0,normalized,unit_price.pattern,69,85,"unit price 1,250",0.98,high
+3,amount,2500.0,normalized,amount.pattern,89,102,"total 2,500tk",0.97,high
+3,percent,,unknown,,,,,,
+3,city,,unknown,,,,,,
+3,payment_method,,unknown,,,,,,
+3,paid_status,,unknown,,,,,,
+3,url,,unknown,,,,,,
+4,date,2026-03-16,normalized,date.pattern,40,50,16/03/2026,0.97,high
+4,person_name,Nusrat Jahan,extracted,person_name.pattern,0,12,Nusrat Jahan,0.85,medium
+4,phone,01912334455,normalized,phone.pattern,74,86,01912-334455,0.98,high
+4,email,,unknown,,,,,,
+4,order_id,,unknown,,,,,,
+4,product,Cotton Saree,extracted,product.pattern,21,33,Cotton Saree,0.78,medium
+4,category,Clothing,declared,category.labelled,88,105,category Clothing,0.95,high
+4,quantity,1.0,normalized,quantity.pattern,34,36,x1,0.87,medium
+4,unit_price,,unknown,,,,,,
+4,amount,2800.0,normalized,amount.pattern,52,68,"paid BDT 2,800, ",0.95,high
+4,percent,,unknown,,,,,,
+4,city,Sylhet,extracted,city.pattern,107,113,Sylhet,0.85,medium
+4,payment_method,,unknown,,,,,,
+4,paid_status,paid,extracted,paid_status.pattern,52,56,paid,0.85,medium
+4,url,,unknown,,,,,,
+5,date,2026-03-18,normalized,date.pattern,32,43,18 Mar 2026,0.97,high
+5,person_name,Sabbir Rahman,extracted,person_name.pattern,16,29,Sabbir Rahman,0.62,low
+5,phone,01612778899,normalized,phone.pattern,79,91,01612-778899,0.98,high
+5,email,,unknown,,,,,,
+5,order_id,B-2041,normalized,order_id.pattern,0,13,Order #B-2041,0.95,high
+5,product,USB Cable,extracted,product.pattern,49,58,USB Cable,0.65,low
+5,category,,unknown,,,,,,
+5,quantity,4.0,normalized,quantity.pattern,46,49,4x ,0.96,high
+5,unit_price,250.0,normalized,unit_price.pattern,59,66,@ 250tk,0.94,high
+5,amount,1000.0,normalized,amount.pattern,67,76,"= 1,000tk",0.97,high
+5,percent,,unknown,,,,,,
+5,city,Dhaka,extracted,city.pattern,94,99,Dhaka,0.85,medium
+5,payment_method,,unknown,,,,,,
+5,paid_status,,unknown,,,,,,
+5,url,,unknown,,,,,,
+6,date,2026-03-12,normalized,date.pattern,13,23,12/03/2026,0.97,high
+6,person_name,Rahim Uddin,extracted,person_name.pattern,0,11,Rahim Uddin,0.85,medium
+6,phone,01712345678,normalized,phone.pattern,79,91,01712-345678,0.98,high
+6,email,,unknown,,,,,,
+6,order_id,A-1023,normalized,order_id.pattern,59,72,order #A-1023,0.95,high
+6,product,Wireless Mouse,extracted,product.pattern,44,58,Wireless Mouse,0.85,medium
+6,category,Electronics,extracted,category.pattern,100,111,Electronics,0.7,low
+6,quantity,3.0,normalized,quantity.pattern,41,44,3x ,0.94,high
+6,unit_price,,unknown,,,,,,
+6,amount,4500.0,normalized,amount.pattern,24,36,"paid 4,500tk",0.95,high
+6,percent,,unknown,,,,,,
+6,city,Dhaka,extracted,city.pattern,93,98,Dhaka,0.85,medium
+6,payment_method,,unknown,,,,,,
+6,paid_status,paid,extracted,paid_status.pattern,24,28,paid,0.85,medium
+6,url,,unknown,,,,,,
+7,date,2026-03-18,normalized,date.pattern,32,43,18 Mar 2026,0.97,high
+7,person_name,Sabbir Rahman,extracted,person_name.pattern,16,29,Sabbir Rahman,0.62,low
+7,phone,01612778899,normalized,phone.pattern,79,91,01612-778899,0.98,high
+7,email,,unknown,,,,,,
+7,order_id,B-2041,normalized,order_id.pattern,0,13,Order #B-2041,0.95,high
+7,product,USB Cable,extracted,product.pattern,49,58,USB Cable,0.65,low
+7,category,,unknown,,,,,,
+7,quantity,4.0,normalized,quantity.pattern,46,49,4x ,0.96,high
+7,unit_price,250.0,normalized,unit_price.pattern,59,66,@ 250tk,0.94,high
+7,amount,1000.0,normalized,amount.pattern,67,76,"= 1,000tk",0.97,high
+7,percent,,unknown,,,,,,
+7,city,Dhaka,extracted,city.pattern,94,99,Dhaka,0.85,medium
+7,payment_method,,unknown,,,,,,
+7,paid_status,,unknown,,,,,,
+7,url,,unknown,,,,,,
+8,date,2026-03-20,normalized,date.pattern,14,24,20/03/2026,0.97,high
+8,person_name,Tanvir Hasan,extracted,person_name.pattern,0,12,Tanvir Hasan,0.85,medium
+8,phone,01714556677,normalized,phone.pattern,67,79,01714-556677,0.98,high
+8,email,,unknown,,,,,,
+8,order_id,C-3010,normalized,order_id.pattern,81,94,order #C-3010,0.95,high
+8,product,Power Bank,extracted,product.pattern,29,39,Power Bank,0.85,medium
+8,category,,unknown,,,,,,
+8,quantity,3.0,normalized,quantity.pattern,26,29,3x ,0.69,low
+8,unit_price,1200.0,normalized,unit_price.pattern,40,49,"@ 1,200tk",0.67,low
+8,amount,3000.0,normalized,amount.pattern,50,59,"= 3,000tk",0.7,low
+8,percent,,unknown,,,,,,
+8,city,Dhaka,extracted,city.pattern,96,101,Dhaka,0.85,medium
+8,payment_method,,unknown,,,,,,
+8,paid_status,,unknown,,,,,,
+8,url,,unknown,,,,,,
+9,date,2026-03-21,normalized,date.pattern,11,21,21/03/2026,0.97,high
+9,person_name,Priya Das,extracted,person_name.pattern,0,9,Priya Das,0.85,medium
+9,phone,01813445566,normalized,phone.pattern,98,110,01813-445566,0.98,high
+9,email,,unknown,,,,,,
+9,order_id,D-4012,normalized,order_id.pattern,112,125,order #D-4012,0.95,high
+9,product,Leather Wallet,declared,product.labelled,76,90,Leather Wallet,0.95,high
+9,category,,unknown,,,,,,
+9,quantity,2.0,normalized,quantity.pattern,30,37,2 items,0.67,low
+9,unit_price,1500.0,normalized,unit_price.pattern,41,53,"1,500tk each",0.69,low
+9,amount,2500.0,normalized,amount.pattern,55,68,"total 2,500tk",0.7,low
+9,percent,,unknown,,,,,,
+9,city,,unknown,,,,,,
+9,payment_method,,unknown,,,,,,
+9,paid_status,,unknown,,,,,,
+9,url,,unknown,,,,,,
+10,date,,unknown,,,,,,
+10,person_name,Sharmin Sultana,extracted,person_name.pattern,0,15,Sharmin Sultana,0.85,medium
+10,phone,01915223344,normalized,phone.pattern,64,76,01915-223344,0.98,high
+10,email,,unknown,,,,,,
+10,order_id,D-4015,normalized,order_id.pattern,78,91,order #D-4015,0.95,high
+10,product,Hand Bag,extracted,product.pattern,48,56,Hand Bag,0.85,medium
+10,category,,unknown,,,,,,
+10,quantity,1.0,normalized,quantity.pattern,45,48,1x ,0.94,high
+10,unit_price,,unknown,,,,,,
+10,amount,1800.0,normalized,amount.pattern,28,40,"paid 1,800tk",0.95,high
+10,percent,,unknown,,,,,,
+10,city,,unknown,,,,,,
+10,payment_method,,unknown,,,,,,
+10,paid_status,paid,extracted,paid_status.pattern,28,32,paid,0.85,medium
+10,url,,unknown,,,,,,
+11,date,2027-12-25,normalized,date.pattern,11,21,25/12/2027,0.55,low
+11,person_name,Mim Akter,extracted,person_name.pattern,0,9,Mim Akter,0.85,medium
+11,phone,01717889900,normalized,phone.pattern,63,75,01717-889900,0.98,high
+11,email,,unknown,,,,,,
+11,order_id,E-5020,normalized,order_id.pattern,77,90,order #E-5020,0.95,high
+11,product,Winter Jacket,extracted,product.pattern,42,55,Winter Jacket,0.85,medium
+11,category,,unknown,,,,,,
+11,quantity,2.0,normalized,quantity.pattern,39,42,2x ,0.94,high
+11,unit_price,,unknown,,,,,,
+11,amount,5200.0,normalized,amount.pattern,22,34,"paid 5,200tk",0.95,high
+11,percent,,unknown,,,,,,
+11,city,Khulna,extracted,city.pattern,92,98,Khulna,0.85,medium
+11,payment_method,,unknown,,,,,,
+11,paid_status,paid,extracted,paid_status.pattern,22,26,paid,0.85,medium
+11,url,,unknown,,,,,,
+12,date,2026-03-22,normalized,date.pattern,16,26,22/03/2026,0.97,high
+12,person_name,Arif Chowdhury,extracted,person_name.pattern,0,14,Arif Chowdhury,0.85,medium
+12,phone,,unknown,,,,,,
+12,email,,unknown,,,,,,
+12,order_id,F-6030,normalized,order_id.pattern,61,74,order #F-6030,0.95,high
+12,product,Office Chair,extracted,product.pattern,47,59,Office Chair,0.85,medium
+12,category,Furniture,extracted,category.pattern,83,92,Furniture,0.7,low
+12,quantity,1.0,normalized,quantity.pattern,44,47,1x ,0.94,high
+12,unit_price,,unknown,,,,,,
+12,amount,7500.0,normalized,amount.pattern,27,39,"paid 7,500tk",0.95,high
+12,percent,,unknown,,,,,,
+12,city,Dhaka,extracted,city.pattern,76,81,Dhaka,0.85,medium
+12,payment_method,,unknown,,,,,,
+12,paid_status,paid,extracted,paid_status.pattern,27,31,paid,0.85,medium
+12,url,,unknown,,,,,,
+13,date,2026-03-23,normalized,date.pattern,17,27,23/03/2026,0.97,high
+13,person_name,Tabassum Rahman,extracted,person_name.pattern,0,15,Tabassum Rahman,0.85,medium
+13,phone,01718112233,normalized,phone.pattern,62,74,01718-112233,0.98,high
+13,email,,unknown,,,,,,
+13,order_id,G-7040,normalized,order_id.pattern,76,89,order #G-7040,0.95,high
+13,product,Ceramic Mug Set,extracted,product.pattern,39,54,Ceramic Mug Set,0.85,medium
+13,category,,unknown,,,,,,
+13,quantity,2.0,normalized,quantity.pattern,36,39,2x ,0.94,high
+13,unit_price,,unknown,,,,,,
+13,amount,,unknown,,,,,,
+13,percent,,unknown,,,,,,
+13,city,,unknown,,,,,,
+13,payment_method,,unknown,,,,,,
+13,paid_status,,unknown,,,,,,
+13,url,,unknown,,,,,,
+14,date,2026-03-24,normalized,date.pattern,14,24,24/03/2026,0.97,high
+14,person_name,Hasan Mahmud,extracted,person_name.pattern,0,12,Hasan Mahmud,0.85,medium
+14,phone,,unknown,,,,,,
+14,email,,unknown,,,,,,
+14,order_id,H-8050,normalized,order_id.pattern,40,53,order #H-8050,0.95,high
+14,product,Desk Lamp,extracted,product.pattern,29,38,Desk Lamp,0.85,medium
+14,category,,unknown,,,,,,
+14,quantity,1.0,normalized,quantity.pattern,26,29,1x ,0.94,high
+14,unit_price,,unknown,,,,,,
+14,amount,,unknown,,,,,,
+14,percent,,unknown,,,,,,
+14,city,Rajshahi,extracted,city.pattern,55,63,Rajshahi,0.85,medium
+14,payment_method,,unknown,,,,,,
+14,paid_status,,unknown,,,,,,
+14,url,,unknown,,,,,,
+15,date,2026-03-25,normalized,date.pattern,15,25,25/03/2026,0.97,high
+15,person_name,Kamal Hossain,extracted,person_name.pattern,0,13,Kamal Hossain,0.85,medium
+15,phone,01615667788,normalized,phone.pattern,69,81,01615-667788,0.98,high
+15,email,,unknown,,,,,,
+15,order_id,I-9060,normalized,order_id.pattern,83,96,order #I-9060,0.95,high
+15,product,Gaming Laptop,extracted,product.pattern,48,61,Gaming Laptop,0.85,medium
+15,category,Electronics,extracted,category.pattern,98,109,Electronics,0.7,low
+15,quantity,1.0,normalized,quantity.pattern,45,48,1x ,0.94,high
+15,unit_price,,unknown,,,,,,
+15,amount,185000.0,normalized,amount.pattern,26,40,"paid 185,000tk",0.95,high
+15,percent,,unknown,,,,,,
+15,city,Dhaka,extracted,city.pattern,111,116,Dhaka,0.85,medium
+15,payment_method,,unknown,,,,,,
+15,paid_status,paid,extracted,paid_status.pattern,26,30,paid,0.85,medium
+15,url,,unknown,,,,,,
+16,date,2026-03-26,normalized,date.pattern,0,10,26-03-2026,0.97,high
+16,person_name,Farhana Ahmed,extracted,person_name.pattern,12,25,Farhana Ahmed,0.8,medium
+16,phone,01512667788,normalized,phone.pattern,76,88,01512-667788,0.98,high
+16,email,,unknown,,,,,,
+16,order_id,,unknown,,,,,,
+16,product,Notebook Pack,extracted,product.pattern,39,52,Notebook Pack,0.85,medium
+16,category,,unknown,,,,,,
+16,quantity,5.0,normalized,quantity.pattern,36,39,5x ,0.94,high
+16,unit_price,,unknown,,,,,,
+16,amount,750.0,normalized,amount.pattern,54,66,amount 750tk,0.95,high
+16,percent,,unknown,,,,,,
+16,city,Khulna,extracted,city.pattern,90,96,Khulna,0.85,medium
+16,payment_method,,unknown,,,,,,
+16,paid_status,,unknown,,,,,,
+16,url,,unknown,,,,,,
+17,date,2026-03-27,normalized,date.pattern,23,33,2026-03-27,0.97,high
+17,person_name,Omar Faruk,declared,person_name.labelled,41,51,Omar Faruk,0.98,high
+17,phone,01312445566,normalized,phone.pattern,109,121,01312-445566,0.98,high
+17,email,,unknown,,,,,,
+17,order_id,J-1101,normalized,order_id.pattern,0,15,Invoice #J-1101,0.95,high
+17,product,Running Shoes,declared,product.labelled,62,75,Running Shoes,0.95,high
+17,category,,unknown,,,,,,
+17,quantity,1.0,declared,quantity.labelled,77,82,Qty 1,0.98,high
+17,unit_price,,unknown,,,,,,
+17,amount,4200.0,normalized,amount.pattern,84,100,"Total: 4,200 BDT",0.95,high
+17,percent,,unknown,,,,,,
+17,city,,unknown,,,,,,
+17,payment_method,,unknown,,,,,,
+17,paid_status,,unknown,,,,,,
+17,url,,unknown,,,,,,
+18,date,2026-03-28,normalized,date.pattern,17,27,28/03/2026,0.97,high
+18,person_name,Rina Begum,declared,person_name.labelled,38,56,Rina Begum Product,0.98,high
+18,phone,01719887766,normalized,phone.pattern,94,106,01719-887766,0.98,high
+18,email,,unknown,,,,,,
+18,order_id,,unknown,,,,,,
+18,product,Mixer Grinder,extracted,product.pattern,58,71,Mixer Grinder,0.65,low
+18,category,,unknown,,,,,,
+18,quantity,1.0,normalized,quantity.pattern,73,77,1 pc,0.92,high
+18,unit_price,,unknown,,,,,,
+18,amount,6800.0,normalized,amount.pattern,79,86,"6,800tk",0.92,high
+18,percent,,unknown,,,,,,
+18,city,Rajshahi,extracted,city.pattern,108,116,Rajshahi,0.85,medium
+18,payment_method,,unknown,,,,,,
+18,paid_status,,unknown,,,,,,
+18,url,,unknown,,,,,,
+19,date,2026-03-29,normalized,date.pattern,3,13,29/03/2026,0.97,high
+19,person_name,Shakil Khan,extracted,person_name.pattern,15,26,Shakil Khan,0.8,medium
+19,phone,01812990011,normalized,phone.pattern,63,75,01812-990011,0.98,high
+19,email,,unknown,,,,,,
+19,order_id,K-1202,normalized,order_id.pattern,77,90,Order #K-1202,0.95,high
+19,product,Phone Case,extracted,product.pattern,45,55,Phone Case,0.85,medium
+19,category,,unknown,,,,,,
+19,quantity,2.0,normalized,quantity.pattern,42,45,2x ,0.94,high
+19,unit_price,,unknown,,,,,,
+19,amount,950.0,normalized,amount.pattern,27,37,paid 950tk,0.95,high
+19,percent,,unknown,,,,,,
+19,city,Dhaka,extracted,city.pattern,92,97,Dhaka,0.85,medium
+19,payment_method,,unknown,,,,,,
+19,paid_status,paid,extracted,paid_status.pattern,27,31,paid,0.85,medium
+19,url,,unknown,,,,,,
+20,date,2026-03-30,normalized,date.pattern,18,28,30/03/2026,0.97,high
+20,person_name,Ayesha Siddiqua,extracted,person_name.pattern,0,15,Ayesha Siddiqua,0.85,medium
+20,phone,01911223344,normalized,phone.pattern,67,79,01911-223344,0.98,high
+20,email,,unknown,,,,,,
+20,order_id,,unknown,,,,,,
+20,product,Saree Blouse,extracted,product.pattern,31,43,Saree Blouse,0.65,low
+20,category,Clothing,extracted,category.pattern,82,90,Clothing,0.7,low
+20,quantity,1.0,declared,quantity.labelled,59,64,qty 1,0.98,high
+20,unit_price,,unknown,,,,,,
+20,amount,1450.0,normalized,amount.pattern,46,56,"1,450 taka",0.92,high
+20,percent,,unknown,,,,,,
+20,city,,unknown,,,,,,
+20,payment_method,,unknown,,,,,,
+20,paid_status,,unknown,,,,,,
+20,url,,unknown,,,,,,
+21,date,2026-03-31,normalized,date.pattern,49,59,31/03/2026,0.97,high
+21,person_name,Imran Hossain,extracted,person_name.pattern,0,13,Imran Hossain,0.85,medium
+21,phone,01619334455,normalized,phone.pattern,67,79,01619-334455,0.98,high
+21,email,,unknown,,,,,,
+21,order_id,L-1303,normalized,order_id.pattern,81,94,order #L-1303,0.95,high
+21,product,Water Bottle,normalized,product.pattern,23,36,Water Bottle ,0.78,medium
+21,category,,unknown,,,,,,
+21,quantity,,unknown,,,,,,
+21,unit_price,,unknown,,,,,,
+21,amount,1200.0,normalized,amount.pattern,37,44,"1,200tk",0.92,high
+21,percent,,unknown,,,,,,
+21,city,,unknown,,,,,,
+21,payment_method,,unknown,,,,,,
+21,paid_status,,unknown,,,,,,
+21,url,,unknown,,,,,,
+22,date,2026-04-01,normalized,date.pattern,40,50,01/04/2026,0.97,high
+22,person_name,Sadia Afrin,extracted,person_name.pattern,26,37,Sadia Afrin,0.62,low
+22,phone,01715667788,normalized,phone.pattern,82,94,01715-667788,0.98,high
+22,email,,unknown,,,,,,
+22,order_id,,unknown,,,,,,
+22,product,Kitchen Towel Set,extracted,product.pattern,56,73,Kitchen Towel Set,0.85,medium
+22,category,,unknown,,,,,,
+22,quantity,3.0,normalized,quantity.pattern,53,56,3x ,0.94,high
+22,unit_price,,unknown,,,,,,
+22,amount,2350.0,normalized,amount.pattern,16,23,"2,350tk",0.92,high
+22,percent,,unknown,,,,,,
+22,city,,unknown,,,,,,
+22,payment_method,bKash,extracted,payment_method.pattern,9,14,bKash,0.85,medium
+22,paid_status,paid,normalized,paid_status.pattern,0,4,Paid,0.85,medium
+22,url,,unknown,,,,,,
+23,date,2026-04-02,normalized,date.pattern,0,10,2026-04-02,0.97,high
+23,person_name,Nadia Islam,extracted,person_name.pattern,12,23,Nadia Islam,0.62,low
+23,phone,01817221133,normalized,phone.pattern,93,105,01817-221133,0.98,high
+23,email,nadia.islam@gmail.com,extracted,email.pattern,31,52,nadia.islam@gmail.com,0.98,high
+23,order_id,,unknown,,,,,,
+23,product,Yoga Mat,extracted,product.pattern,65,73,Yoga Mat,0.85,medium
+23,category,,unknown,,,,,,
+23,quantity,2.0,normalized,quantity.pattern,62,65,2x ,0.94,high
+23,unit_price,,unknown,,,,,,
+23,amount,3000.0,normalized,amount.pattern,78,85,"3,000tk",0.92,high
+23,percent,,unknown,,,,,,
+23,city,Cumilla,extracted,city.pattern,107,114,Cumilla,0.85,medium
+23,payment_method,,unknown,,,,,,
+23,paid_status,,unknown,,,,,,
+23,url,,unknown,,,,,,
+24,date,2026-04-03,normalized,date.pattern,43,53,03/04/2026,0.97,high
+24,person_name,Fahim Rahman,declared,person_name.labelled,24,41,Fahim Rahman date,0.98,high
+24,phone,01913445566,normalized,phone.pattern,111,123,01913-445566,0.98,high
+24,email,,unknown,,,,,,
+24,order_id,M-1404,normalized,order_id.pattern,0,13,Order #M-1404,0.95,high
+24,product,Mechanical Keyboard,declared,product.labelled,60,79,Mechanical Keyboard,0.95,high
+24,category,,unknown,,,,,,
+24,quantity,1.0,declared,quantity.labelled,81,87,qty: 1,0.98,high
+24,unit_price,,unknown,,,,,,
+24,amount,5600.0,normalized,amount.pattern,89,103,"total: 5,600tk",0.95,high
+24,percent,,unknown,,,,,,
+24,city,,unknown,,,,,,
+24,payment_method,,unknown,,,,,,
+24,paid_status,,unknown,,,,,,
+24,url,,unknown,,,,,,
+25,date,2026-04-04,normalized,date.pattern,11,21,04/04/2026,0.97,high
+25,person_name,Rubel Mia,extracted,person_name.pattern,0,9,Rubel Mia,0.85,medium
+25,phone,01716778899,normalized,phone.pattern,61,73,01716-778899,0.98,high
+25,email,,unknown,,,,,,
+25,order_id,N-1505,normalized,order_id.pattern,75,88,order #N-1505,0.95,high
+25,product,Led Bulb,normalized,product.pattern,27,35,LED Bulb,0.85,medium
+25,category,,unknown,,,,,,
+25,quantity,10.0,normalized,quantity.pattern,23,27,10x ,0.96,high
+25,unit_price,180.0,normalized,unit_price.pattern,36,43,@ 180tk,0.94,high
+25,amount,1800.0,normalized,amount.pattern,44,53,"= 1,800tk",0.97,high
+25,percent,,unknown,,,,,,
+25,city,Dhaka,extracted,city.pattern,90,95,Dhaka,0.85,medium
+25,payment_method,,unknown,,,,,,
+25,paid_status,,unknown,,,,,,
+25,url,,unknown,,,,,,
+26,date,2026-04-05,normalized,date.pattern,15,25,05/04/2026,0.97,high
+26,person_name,Marium Akter,extracted,person_name.pattern,0,12,Marium Akter,0.85,medium
+26,phone,01514332211,normalized,phone.pattern,64,76,01514-332211,0.98,high
+26,email,,unknown,,,,,,
+26,order_id,,unknown,,,,,,
+26,product,Handmade Soap Set,extracted,product.pattern,28,45,Handmade Soap Set,0.65,low
+26,category,,unknown,,,,,,
+26,quantity,6.0,normalized,quantity.pattern,48,53,6 pcs,0.92,high
+26,unit_price,,unknown,,,,,,
+26,amount,900.0,normalized,amount.pattern,56,61,900tk,0.92,high
+26,percent,,unknown,,,,,,
+26,city,,unknown,,,,,,
+26,payment_method,,unknown,,,,,,
+26,paid_status,,unknown,,,,,,
+26,url,,unknown,,,,,,
+27,date,2026-04-06,normalized,date.pattern,8,18,06/04/2026,0.97,high
+27,person_name,Jamil Ahmed,extracted,person_name.pattern,20,31,Jamil Ahmed,0.8,medium
+27,phone,01319887766,normalized,phone.pattern,102,114,01319-887766,0.98,high
+27,email,jamil.ahmed@yahoo.com,extracted,email.pattern,79,100,jamil.ahmed@yahoo.com,0.98,high
+27,order_id,,unknown,,,,,,
+27,product,Sunglasses,extracted,product.pattern,50,60,Sunglasses,0.65,low
+27,category,,unknown,,,,,,
+27,quantity,1.0,declared,quantity.labelled,62,67,qty 1,0.98,high
+27,unit_price,,unknown,,,,,,
+27,amount,3300.0,normalized,amount.pattern,32,46,"paid Tk 3,300 ",0.95,high
+27,percent,,unknown,,,,,,
+27,city,,unknown,,,,,,
+27,payment_method,,unknown,,,,,,
+27,paid_status,paid,extracted,paid_status.pattern,32,36,paid,0.85,medium
+27,url,,unknown,,,,,,
+28,date,2026-04-07,normalized,date.pattern,13,24,07 Apr 2026,0.97,high
+28,person_name,Faruk Ahmed,extracted,person_name.pattern,0,11,Faruk Ahmed,0.85,medium
+28,phone,01611998877,normalized,phone.pattern,86,98,01611-998877,0.98,high
+28,email,,unknown,,,,,,
+28,order_id,O-1606,normalized,order_id.pattern,100,113,order #O-1606,0.95,high
+28,product,Backpack,extracted,product.pattern,39,47,Backpack,0.85,medium
+28,category,Travel,declared,category.labelled,115,131,category: Travel,0.95,high
+28,quantity,2.0,normalized,quantity.pattern,36,39,2x ,0.94,high
+28,unit_price,,unknown,,,,,,
+28,amount,4600.0,normalized,amount.pattern,52,62,"4,600 taka",0.92,high
+28,percent,,unknown,,,,,,
+28,city,Dhaka,extracted,city.pattern,73,78,Dhaka,0.85,medium
+28,payment_method,,unknown,,,,,,
+28,paid_status,,unknown,,,,,,
+28,url,,unknown,,,,,,
+29,date,2026-04-08,normalized,date.pattern,0,10,08.04.2026,0.97,high
+29,person_name,Lima Akter,extracted,person_name.pattern,13,23,Lima Akter,0.62,low
+29,phone,01917665544,normalized,phone.pattern,58,70,01917-665544,0.98,high
+29,email,,unknown,,,,,,
+29,order_id,,unknown,,,,,,
+29,product,Hair Dryer,normalized,product.pattern,29,51,"Hair Dryer - 2,750tk -",0.85,medium
+29,category,,unknown,,,,,,
+29,quantity,1.0,normalized,quantity.pattern,26,29,1x ,0.94,high
+29,unit_price,,unknown,,,,,,
+29,amount,2750.0,normalized,amount.pattern,42,49,"2,750tk",0.92,high
+29,percent,,unknown,,,,,,
+29,city,Chattogram,extracted,city.pattern,73,83,Chattogram,0.85,medium
+29,payment_method,,unknown,,,,,,
+29,paid_status,,unknown,,,,,,
+29,url,,unknown,,,,,,
+30,date,2026-04-09,normalized,date.pattern,16,26,09/04/2026,0.97,high
+30,person_name,Anika Tabassum,extracted,person_name.pattern,0,14,Anika Tabassum,0.85,medium
+30,phone,01713221144,normalized,phone.pattern,69,81,01713-221144,0.98,high
+30,email,,unknown,,,,,,
+30,order_id,P-1707,normalized,order_id.pattern,83,96,order #P-1707,0.95,high
+30,product,Cotton T-Shirt,extracted,product.pattern,47,61,Cotton T-Shirt,0.85,medium
+30,category,Clothing,extracted,category.pattern,105,113,Clothing,0.7,low
+30,quantity,2.0,normalized,quantity.pattern,44,47,2x ,0.94,high
+30,unit_price,,unknown,,,,,,
+30,amount,1650.0,normalized,amount.pattern,27,39,"paid 1,650tk",0.95,high
+30,percent,,unknown,,,,,,
+30,city,Dhaka,extracted,city.pattern,98,103,Dhaka,0.85,medium
+30,payment_method,,unknown,,,,,,
+30,paid_status,paid,extracted,paid_status.pattern,27,31,paid,0.85,medium
+30,url,,unknown,,,,,,
