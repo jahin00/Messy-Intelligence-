@@ -1,0 +1,19 @@
+# Messy Intelligence — NEUTRAL light static base.
+# Streamlit can only hold ONE static theme here, so this is just a
+# neutral starting point: the in-app theme picker (sidebar → Appearance)
+# drives every surface/text colour at runtime through CSS variables
+# (--mi-*) and the Plotly helpers. Dark themes therefore render with
+# white text even though this static base is "light".
+[theme]
+base = "light"
+primaryColor = "#0F766E"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F1F5F9"
+textColor = "#111827"
+font = "sans serif"
+
+[server]
+maxUploadSize = 200
+
+[client]
+toolbarMode = "minimal"

@@ -1,0 +1,4 @@
+nicegui>=4.1
+pandas>=2.0
+plotly>=5.22
+openpyxl>=3.1
